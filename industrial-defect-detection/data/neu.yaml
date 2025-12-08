@@ -1,0 +1,13 @@
+path: C:/Users/user/Desktop/data-analysis-projects/industrial-defect-detection/data/raw/NEU-DET
+
+train: train/images
+val: valid/images
+
+nc: 6
+names:
+  - crazing
+  - inclusion
+  - patches
+  - pitted_surface
+  - rolled_in_scale
+  - scratches

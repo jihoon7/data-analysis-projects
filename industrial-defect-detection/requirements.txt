@@ -1,0 +1,23 @@
+# Object Detection / YOLO
+ultralytics>=8.0.0
+
+# 이미지 처리 / 배열
+opencv-python
+numpy
+pillow
+
+# 데이터 분석 / 시각화
+pandas
+matplotlib
+seaborn
+scikit-learn
+
+# 웹 대시보드
+streamlit
+
+# 설정 / 유틸
+pyyaml
+
+# 노트북 환경 (개발용)
+jupyter
+ipykernel
